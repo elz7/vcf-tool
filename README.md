@@ -32,7 +32,7 @@ Suppose you have ***phones.txt***
 
 Type ```$ vcf-tool phones.txt``` into terminal and you will get ***phones.vcf*** ready for importing into Android Contacts app.
 
-# Requiriments
+# Requirements
 Go >= 1.26.4
 
 
